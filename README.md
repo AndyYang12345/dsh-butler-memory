@@ -1,5 +1,16 @@
 # dsh-butler-memory
 
+> [!WARNING]
+> **Deprecated — this DSH integration plugin is no longer maintained.**
+> DSH changes rapidly, and this plugin is not being updated to follow newer
+> releases. The compatibility notes below describe the versions that were tested
+> at the time; they are not a promise of compatibility with current DSH. This
+> repository remains available as a historical reference.
+>
+> **已停止维护：仅限这个 DSH 接入插件。** 由于 DSH 上游更新较快，本插件不再跟进新版；
+> 下文的安装与兼容性记录仅代表当时的测试结果。此声明**不适用于**独立的
+> `ai-butler-framework` 或 `butler-memory-mcp` 项目。
+
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![DSH](https://img.shields.io/badge/DSH-bundle%20%2B%20client-purple)](https://github.com/deepseek-ai/DeepSeek-Harness)
 
